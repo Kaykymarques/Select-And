@@ -1,0 +1,247 @@
+SELECIONE * DE DetalhesDoPedido
+ONDE Quantidade > 15 E ID do Produto > 10
+ORDENAR POR OrderDetailID;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderID < 100 E Quantidade > 20
+ORDENAR POR ID DO PRODUTO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE ProductID ESTÁ ENTRE 5 E 15
+E OrderID % 2 = 0
+PEDIR POR Quantidade;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderDetailID > 50
+E ProductID COMO '%0'
+ORDENAR POR ID DO PEDIDO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE Quantidade < 12
+E OrderID ENTRE 100 E 200
+ORDENAR POR ID DO PRODUTO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderID = 300
+E quantidade entre 10 e 20
+ORDENAR POR OrderDetailID;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE ProductID > 20
+E Quantidade % 2 = 1
+ORDENAR POR ID DO PEDIDO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderDetailID % 5 = 0
+E ProductID < 10
+PEDIR POR Quantidade;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE Quantidade > 18
+E OrderID COMO '%3'
+ORDENAR POR ID DO PRODUTO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE ProductID % 4 = 0
+E OrderDetailID < 200
+PEDIR POR Quantidade;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderID % 3 = 0
+E Quantidade > 10
+ORDENAR POR OrderDetailID;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderDetailID COMO '%6'
+E quantidade entre 20 e 40
+ORDENAR POR ID DO PRODUTO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE ProductID < 30
+E OrderID > 100
+PEDIR POR Quantidade;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE Quantidade % 7 = 0
+E OrderDetailID < 300
+ORDENAR POR ID DO PRODUTO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderID ENTRE 150 E 300
+E Quantidade > 25
+ORDENAR POR OrderDetailID;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE Quantidade < 20
+E ProductID COMO '%5'
+ORDENAR POR ID DO PEDIDO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderID > 500
+E ProductID % 3 = 0
+PEDIR POR Quantidade;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderDetailID ENTRE 100 E 200
+E Quantidade < 15
+ORDENAR POR ID DO PRODUTO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE ProductID > 10
+E OrderID < 50
+PEDIR POR Quantidade;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderDetailID < 10
+E Quantidade % 2 = 0
+ORDENAR POR ID DO PEDIDO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderID ENTRE 300 E 400
+E ProductID < 20
+PEDIR POR Quantidade;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE Quantidade > 30
+E OrderDetailID COMO '%8'
+ORDENAR POR ID DO PEDIDO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderID % 6 = 0
+E quantidade entre 15 e 35
+ORDENAR POR ID DO PRODUTO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE ProductID > 25
+E OrderDetailID % 3 = 0
+PEDIR POR Quantidade;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderDetailID > 400
+E OrderID % 5 = 0
+PEDIR POR Quantidade;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE Quantidade < 10
+E OrderID > 50
+ORDENAR POR ID DO PRODUTO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE ProductID ESTÁ ENTRE 5 E 20
+E OrderID COMO '%7'
+ORDENAR POR OrderDetailID;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderID < 200
+E Quantidade > 25
+ORDENAR POR ID DO PRODUTO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE ProductID % 9 = 0
+E quantidade entre 10 e 20
+ORDENAR POR ID DO PEDIDO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE Quantidade > 50
+E ProductID < 30
+ORDENAR POR OrderDetailID;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderDetailID % 4 = 0
+E OrderID < 300
+PEDIR POR Quantidade;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE Quantidade < 5
+E OrderID ENTRE 10 E 100
+ORDENAR POR ID DO PRODUTO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderID É COMO '%2'
+E ProductID > 15
+PEDIR POR Quantidade;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE Quantidade < 12
+E OrderDetailID > 150
+ORDENAR POR ID DO PEDIDO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE ProductID ENTRE 20 E 40
+E Quantidade % 3 = 0
+PEDIR POR Quantidade;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderID > 700
+E Quantidade > 40
+ORDENAR POR ID DO PRODUTO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE ProductID % 8 = 0
+E OrderID < 400
+PEDIR POR Quantidade;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE Quantidade > 15
+E OrderDetailID COMO '%4'
+ORDENAR POR ID DO PEDIDO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderID < 100
+E ProductID ENTRE 10 E 20
+ORDENAR POR OrderDetailID;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE Quantidade < 30
+E ProductID % 5 = 0
+ORDENAR POR ID DO PEDIDO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE ProductID É COMO '%9'
+E Quantidade < 20
+ORDENAR POR OrderDetailID;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderID % 5 = 0
+E ProductID ENTRE 15 E 30
+PEDIR POR Quantidade;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE a quantidade está entre 25 e 50
+E OrderDetailID % 7 = 0
+ORDENAR POR ID DO PEDIDO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderID < 250
+E Quantidade % 6 = 0
+ORDENAR POR ID DO PRODUTO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderID < 250
+E Quantidade % 6 = 0
+ORDENAR POR ID DO PRODUTO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderDetailID ENTRE 50 E 150
+E ProductID > 20
+PEDIR POR Quantidade;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE ProductID É COMO '%0'
+E OrderDetailID % 2 = 0
+ORDENAR POR ID DO PEDIDO;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE a quantidade está entre 10 e 25
+E ProductID < 50
+PEDIR POR Quantidade;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderID É COMO '%1'
+E Quantidade % 5 = 0
+ORDENAR POR OrderDetailID;
+
+SELECIONE * DE DetalhesDoPedido
+ONDE OrderDetailID > 300
+E Quantidade < 12
+ORDENAR POR ID DO PEDIDO;
